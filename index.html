@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewpoint" content="width=device-width, inicial-scale=1.0">
+        <title>Ansh portfolio</title>
+        <style>
+            header
+            {
+                background-color: black;
+                color: white;
+                padding: 20px;
+                border-radius: 10px;
+            }
+            body {
+                font-family: Arial;
+                text-align: center;
+                background-color: lightblue;
+            }
+            img
+            {
+                display: block;
+                margin: 20px auto;
+            }
+            button {
+                padding: 10px 20px;
+                background-color: black;
+                color: whitesmoke;
+                border-radius: 5px;
+            }
+            a {
+                color: white;
+                font-size: 18px;
+                text-decoration: none;  
+            }
+             a:hover {
+            color : yellow;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+        } 
+        section
+        {
+            background-color: #f2f2f2;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        nav {
+            background-color: black;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        footer
+        {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: grey;
+        }
+        button {
+            background-color: black;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: orange;
+            transform: scale(1.1);
+        }
+        nav{
+            background-color: black;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            width: 200px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            transition: 0.35;
+        }
+        @media (max-width:600px) 
+        {
+            .cards
+            {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        .container 
+        {
+            width: 90%;
+        }
+        img
+        {
+            max-width: 100%;
+            height: auto;
+        }
+        h1
+        {
+            font-size: 24px;
+        }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Ansh portfolio</h1>
+            <p>web developer | Learner</p>
+        </header>
+        <div class="container">
+            <nav>
+            <a href="#">Home</a> |
+            <a href="#">About</a> |
+            <a href="#">Contact</a>
+        </nav>
+        <h1>Hello, I am Ansh</h1>
+        <p>I want to earn from home by building skills.</p>
+        <section>
+            <h2>About me</h2>
+            <p>I am learning step by step and i will not quit.</p>
+        </section>
+        <section>
+            <h3>My goals</h3>
+            <ul>
+                <li>Learn web development</li>
+                <li>start learning from home</li>
+                <li>Became independent</li>
+            </ul>
+        </section>
+        <button>Contact Me</button>
+        <section>
+            <h2>Contact me</h2>
+            <a href="https://www.google.com">VISIT GOOGLE</a>
+            <p>Email: anshukumarkeshri46@gmail.com</p>
+            <p>Phone: 8235663680</p>
+        </section>
+        <img src="laptop.jpg" width="200">
+        </div>
+        <div class="cards">
+            <div class="card">
+                <h2>laptop</h2>
+                <p>Best laptop</p>
+            </div>
+            <div class:"card">
+                <h2>Mobile</h2>
+                <p>best Mobile</p>
+            </div>
+        </div>
+        <footer>
+            <p>2026 Ansh | All right reversed</p>
+        </footer>
+    </body>
+</html>
